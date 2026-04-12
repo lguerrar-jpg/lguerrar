@@ -1,5 +1,4 @@
-# lguerrar
-Mi repositorio Personal 
+
 <h1 align="center">✨ Hola, soy Sofía ✨</h1>
 
 <p align="center">
